@@ -34,7 +34,7 @@ Panera:
 1D: Team
 
 
-1. ![](https://github.com/CSUEBCS230Group2/Entreprenuerism-Ethics/blob/main/wikiImages/binder_pic.pdf)
+1. ![](https://github.com/CSUEBCS230Group2/Entreprenuerism-Ethics/blob/main/wikiImages/README.md)
 
 Amandeep Kaur Binder is a CS senior at CSU East Bay. She is working on her Bachelors degree in CS. She has already finished her Associates in CS from Las Positas College. She has worked at Visa as an Automation Engineer. She was a part of the innovation team at Visa where they were working on the pilot projects on cutting edge technologies. Her hobbies include finding out ways to help people using technology so that she can leverage her skills acquired during her degree into real work. 
 
