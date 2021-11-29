@@ -41,7 +41,7 @@ Amandeep Kaur Binder is a CS senior at CSU East Bay. She is working on her Bache
 2. 
 Umaimah Syed is senior at California State University, East Bay graduating soon with a bachelors in computer science. She has worked for BroadStreet, COVID 19 data project. She assisted in designing a mobile webapp to showcase The Covid-19 Project’s collection of data. She makes a great contribution to eHunger with her experience in app development.
 
-
+3. Manjesh Prasad is an Undergraduate Computer Science Senior @ California State University, East Bay. He. is an aspiring competitive programmer that is always striving to find the most optimal solution in any given situations. He is a former Software Engineer student in 42 Silicon Valley and a contestant for the Google Kick Start Competitions. Outside of programming, He also a Jazz Saxophone player and a committed member of PASA for CSUEB. Nice to meet you.
 
 
 1E: Strategy
