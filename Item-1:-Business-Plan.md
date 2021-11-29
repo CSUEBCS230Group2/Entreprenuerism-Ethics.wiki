@@ -43,6 +43,8 @@ Umaimah Syed is senior at California State University, East Bay graduating soon 
 
 3. Manjesh Prasad is an Undergraduate Computer Science Senior @ California State University, East Bay. He. is an aspiring competitive programmer that is always striving to find the most optimal solution in any given situations. He is a former Software Engineer student in 42 Silicon Valley and a contestant for the Google Kick Start Competitions. Outside of programming, He also a Jazz Saxophone player and a committed member of PASA for CSUEB. Nice to meet you.
 
+4. 
+ThuyTien Le is currently a junior at CSUEB. Her major is CS and She is woking towards her Bachelors degree in CS. She is passionate to help others and communities.
 
 1E: Strategy
 
