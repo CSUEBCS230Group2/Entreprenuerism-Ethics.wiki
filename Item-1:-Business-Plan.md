@@ -31,11 +31,9 @@ Panera:
        Being known for its wide selections of pastries and coffee; just like Starbucks, Panera does donate its unsold food to  
        shelters. They seek to end the problem of ending starvation which is what Feeding America represents as well. 
 
-1D: Teams
+1D: Team
 
-1. <img src="(https://github.com/CSUEBCS230Group2/Entreprenuerism-Ethics/blob/main/wikiImages/binder_pic.png)" width="100" height="100">
-
-
+1. Amandeep Kaur Binder is a CS senior at CSU East Bay. She is working on her Bachelors degree in CS. She has already finished her Associates in CS from Las Positas College. She has worked at Visa as an Automation Engineer. She was a part of the innovation team at Visa where they were working on the pilot projects on cutting edge technologies. Her hobbies include finding out ways to help people using technology so that she can leverage her skills acquired during her degree into real work. 
 
 
 
