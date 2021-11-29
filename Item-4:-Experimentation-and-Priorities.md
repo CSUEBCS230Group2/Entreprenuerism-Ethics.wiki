@@ -13,7 +13,9 @@ Making our Api’s public:
  
 Food Trucks:
       We can have a chain of food trucks at different locations so that homeless people have access to the fresh   
-      food.
+      food.We can also collaborate with different food trucks that are already present to use their food to help    
+      homeless people who are hungry. 
+
 
 Kiosk installation:
       We will install kiosks on the streets with a higher volume of homeless people. They can place an order on 
