@@ -33,7 +33,9 @@ Panera:
 
 1D: Teams
 
+1. 
 
+![](/Users/amanb/Desktop/binder_pic.PNG)
 
 
 1E: Strategy
