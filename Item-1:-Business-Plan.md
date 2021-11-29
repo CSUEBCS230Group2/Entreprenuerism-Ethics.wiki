@@ -38,13 +38,25 @@ Panera:
 
 1E: Strategy
 
-For the next 3 - 5 years, we would like to see ourselves as the moderational version of a charitable organization. We would like to deliver the information that people need to find charitable places in order to end the starvation rates. This is very important to realize that there are organizations out there that strive to yield the starvation rates as well.
-According to our strategy, our goal is to yield the starvation percentage within America. There are many different charitable companies that exist as time continues to progress; however, there is not an organization that delivers the goals that standby. With that said, one of the closest competitors we see is the veteran “Feeding America,” who is ranked 2nd largest U.S. charities in the entire world. 
+The yearly strategy that we are going to use is: 
 
+Year 1:  Development stage: 
+	 Doing our best to pass information amongst our peers.
+         This step is really critical, because it can really construct the company’s brand, as well as goals. 
+         We will be opening up a donation page so people can help fund the company.We will have a very limited 
+         amounts of charity enlisted on the app that can help people find out where
+Year 2 - 3: 
+	Open up the application to other charities to be listed on the app.
+        Food donation charities can start enlisting the locations, and events that they will have in order to   
+        benefit the societies. 
+
+Year 4: 
+	Everything will be an open source where anyone can list their donations. 
+	We will still be accepting donations 
 
 1F:
 
-where hunger ends....
+where starvation ends....
 
 
 
