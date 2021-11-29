@@ -33,7 +33,7 @@ Panera:
 
 1D: Teams
 
-1. 
+1. ![](https://github.com/CSUEBCS230Group2/Entreprenuerism-Ethics/wiki/Item-1:-Business-Plan)
 
 
 
