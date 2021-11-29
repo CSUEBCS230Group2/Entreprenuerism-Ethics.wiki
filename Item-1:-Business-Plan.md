@@ -36,6 +36,17 @@ Panera:
 
 
 
+1E: Strategy
+
+
+
+
+1F:
+
+where hunger ends....
+
+
+
 
 
 
