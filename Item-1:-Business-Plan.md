@@ -38,7 +38,8 @@ Panera:
 
 1E: Strategy
 
-
+For the next 3 - 5 years, we would like to see ourselves as the moderational version of a charitable organization. We would like to deliver the information that people need to find charitable places in order to end the starvation rates. This is very important to realize that there are organizations out there that strive to yield the starvation rates as well.
+According to our strategy, our goal is to yield the starvation percentage within America. There are many different charitable companies that exist as time continues to progress; however, there is not an organization that delivers the goals that standby. With that said, one of the closest competitors we see is the veteran “Feeding America,” who is ranked 2nd largest U.S. charities in the entire world. 
 
 
 1F:
