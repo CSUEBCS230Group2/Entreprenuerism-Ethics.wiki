@@ -1,4 +1,4 @@
-1A: Company Name
+ Company Name:
 * eHunger
 
 1B:Long-Term Vision Statement 
@@ -34,12 +34,12 @@ Panera:
 1D: Team
 
 
-1.
+1. ![](https://github.com/CSUEBCS230Group2/Entreprenuerism-Ethics/blob/main/wikiImages/binder_pic.pdf)
 
 Amandeep Kaur Binder is a CS senior at CSU East Bay. She is working on her Bachelors degree in CS. She has already finished her Associates in CS from Las Positas College. She has worked at Visa as an Automation Engineer. She was a part of the innovation team at Visa where they were working on the pilot projects on cutting edge technologies. Her hobbies include finding out ways to help people using technology so that she can leverage her skills acquired during her degree into real work. 
 
 2. 
-
+Umaimah Syed is senior at California State University, East Bay graduating soon with a bachelors in computer science. She has worked for BroadStreet, COVID 19 data project. She assisted in designing a mobile webapp to showcase The Covid-19 Project’s collection of data. She makes a great contribution to eHunger with her experience in app development.
 
 
 
