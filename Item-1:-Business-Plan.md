@@ -33,7 +33,9 @@ Panera:
 
 1D: Teams
 
-1. ![](https://github.com/CSUEBCS230Group2/Entreprenuerism-Ethics/blob/main/wikiImages/binder_pic.png)
+1. <img src="(https://github.com/CSUEBCS230Group2/Entreprenuerism-Ethics/blob/main/wikiImages/binder_pic.png)" width="100" height="100">
+
+
 
 
 
